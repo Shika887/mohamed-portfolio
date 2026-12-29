@@ -35,8 +35,5 @@ Open `index.html` in a browser. No build tools or backend are required.
 ## Important note about the contact form
 This is a front-end assignment demo. JavaScript validates the form in the browser and displays a confirmation message; it does not send or store messages because the assignment does not include a backend.
 
-## Before submitting
-- Replace any sample wording or project details with your own accurate information.
-- Test every navigation link and the contact form.
-- Check the layout on a phone and a desktop browser.
-- Add your real GitHub username to the final live URL.
+Co-authored by: Nexo186 
+
